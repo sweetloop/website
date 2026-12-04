@@ -6,21 +6,21 @@ description: "Order Sweet Loop for your office, parties, and special events."
 <div class="content left">
 <h1>Catering</h1>
 
-We offer a discount for bulk orders.
+We offer a discount for catering orders.
 To place an order, email <a href="mailto:order@sweetloop.ca">order@sweetloop.ca</a> at least 72 hours in advance.
 A minimum of 48 hours notice is required to cancel an order for a full refund.
+In-store pickup only.
 
 ## Classic 6” Cinnamon Sugar
 
 <div class="showcase">
 <div class="txt">
 
-* 30 Churros : $100
-* 40 Churros : $130
-* 50 Churros : $160
-* 60 Churros : $200
-* 100 Churros : $320
-* 200 Churros : $650
+* 30 Churros : $60
+* 40 Churros : $80
+* 50 Churros : $100
+* 100 Churros : $200
+* 200 Churros : $400
 
 (Extra sauce: 10% off)
 
@@ -34,9 +34,9 @@ A minimum of 48 hours notice is required to cancel an order for a full refund.
 
 ## Decorated Churros
 
-* Over 30 Churros: 15% Off
-* Over 40 Churros: 20% Off
-* Over 50 Churros: 25% Off
+* Over 30 Churros: 10% Off
+* Over 40 Churros: 15% Off
+* Over 50 Churros: 20% Off
 
 (Includes sauce and toppings)
 
@@ -46,12 +46,13 @@ A minimum of 48 hours notice is required to cancel an order for a full refund.
 * Over 40 Drinks : 15% Off
 * Over 50 Drinks : 20% Off 
 
-### Delivery and Pickup
+### Pickup
 
 <ul>
-<li><strong>Delivery:</strong> $25 up to 15 km, then +$1/km</li>
-<li><strong>Pickup:</strong> free of charge at our café: <strong>255 King St. N, Unit 12, Waterloo</strong></li>
+<li>Pick up at our store: <strong>255 King St. N, Unit 12, Waterloo</strong></li>
 </ul>
+
+Sorry, delivery not available.
 
 ### Payment
 
