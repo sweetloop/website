@@ -13,11 +13,11 @@ Never pre-made, Sweet Loop churros are piped from dough when ordered and fried i
 
 Gently fried to perfection so they're golden-crispy on the outside and soft-fluffy on the inside, the exceptional quality and taste of Sweet Loop churros have customers coming back to order seconds.
 
-#### Soft Serve, Matcha, and More
+#### Matcha and More
 
 Churros are only the beginning.
-Sweet Loop offers exceptionally rich soft serve ice cream, directly-sourced Korean matcha, espresso, and more.
-There's nothing quite like a hot, fresh churro paired with soft serve and espresso&mdash;a trifecta of joy!
+Sweet Loop offers directly-sourced Korean matcha, ube, espresso, and more.
+There's nothing quite like a hot, fresh churro paired with a cool, creamy matcha drink!
 
 #### Top-Quality Ingredients 
 
