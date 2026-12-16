@@ -292,6 +292,24 @@ footer a { color: white; }
 }
 .promo-fine { font-size: 0.9rem; margin-top: 1.25rem !important; color: #555; }
 
+.holiday-hours {
+  width: calc(100% - 1rem);
+  max-width: 420px;
+  margin: 0 auto 2rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid #f0d5dc;
+  border-radius: 2em;
+  background: linear-gradient(160deg, #fbeef1 0%, #fffaf3 55%, #f1f7e8 100%);
+  box-shadow: 0 10px 30px rgba(122, 46, 69, 0.15), 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+.holiday-hours h2 { margin: 0 0 0.75rem; font-size: 1.6rem; text-align: center; color: var(--deep-berry); }
+.holiday-hours table { width: 100%; border-collapse: collapse; }
+.holiday-hours tr + tr { border-top: 1px dashed #e3bcc6; }
+.holiday-hours th, .holiday-hours td { padding: 0.5rem 0.25rem; }
+.holiday-hours th { text-align: left; }
+.holiday-hours th small { display: block; font-weight: normal; color: var(--warm-brown); }
+.holiday-hours td { text-align: right; white-space: nowrap; }
+
 /* ------------------------------------------------------------------------ */
 /* Small screens: <= 640px                                                  */
 /* ------------------------------------------------------------------------ */
